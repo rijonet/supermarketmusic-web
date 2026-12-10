@@ -2,6 +2,4 @@
 deployment:
   tasks:
     - export DEPLOYPATH=$HOME/public_html/
-    - /bin/cp index.html $DEPLOYPATH
-    - /bin/cp flyer.jpg poster.jpg envivo.mp4 $DEPLOYPATH
-    - /bin/cp favicon.ico favicon.svg apple-touch-icon.png $DEPLOYPATH
+    - /bin/cp index.html favicon.svg $DEPLOYPATH
