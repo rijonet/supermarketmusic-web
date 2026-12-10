@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2c230"/><stop offset=".6" stop-color="#ee7a2c"/><stop offset="1" stop-color="#e2402a"/></linearGradient>
+<path id="lf" d="M0 0 C 6 -1.6 13 -2 19 -1 C 13 0 6 .6 0 1.4Z"/>
+</defs>
+<rect width="64" height="64" rx="14" fill="url(#sky)"/>
+<circle cx="40" cy="38" r="13" fill="#fff3c4" opacity=".9"/>
+<rect x="0" y="50" width="64" height="14" fill="#178d92"/>
+<path d="M0 52 Q16 49 32 52 T64 52 V56 H0Z" fill="#2bb3b8"/>
+<g fill="#2b2118">
+<path d="M13 64 C 14 50 16 38 20 26 L22.5 26.6 C 19 38 17.5 50 17 64Z"/>
+<g transform="translate(21 26)">
+<use href="#lf" transform="rotate(-160) scale(1.05)"/>
+<use href="#lf" transform="rotate(-130) scale(1.1)"/>
+<use href="#lf" transform="rotate(-95) scale(.9)"/>
+<use href="#lf" transform="rotate(-55) scale(1.1)"/>
+<use href="#lf" transform="rotate(-25) scale(1.05)"/>
+<use href="#lf" transform="rotate(10) scale(.95)"/>
+<use href="#lf" transform="rotate(150) scale(.9)"/>
+</g>
+</g>
+</svg>

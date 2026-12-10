@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supermarket Music</title>
+<meta name="claude:search" content="Sitio web de la banda Supermarket Music, de La Barra, Punta del Este, Uruguay. Muestra la próxima fecha con su flyer, los integrantes con sus instrumentos y enlaces a Instagram, un video en vivo y sus temas en Spotify. Estilo póster de verano con sombra de palmera, arena, amarillo, turquesa y rojo atardecer.">
+<meta name="description" content="Supermarket Music, banda de La Barra, Punta del Este. Próxima fecha: El Popu Sunset, domingo 13 de diciembre, 19:00 hs.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#e2402a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: verano, relajado, de playa al atardecer; cálido y directo.
+   IDEA: el flyer pegado en una pared de arena con la sombra de una palmera — la web es esa pared.
+   PICTURE: sombra de palmera gigante sobre arena + el nombre en letra pincel amarilla + tarjeta de la fecha.
+   COLOUR and TYPE: arena #e6cfa6, sombra #5b4a3a, amarillo #f2c230, turquesa #2bb3b8, rojo sunset #e2402a; Kaushan Script + Outfit.
+   LAYOUT: cartel a pantalla completa, luego bandas planas: fecha, banda, video, contacto. */
+:root{color-scheme:light dark;--bg:light-dark(#e9d4ab,#1d1712);--sand2:light-dark(#dcc293,#2a2019);--ink:light-dark(#2b2118,#f4e6cc);--soft:light-dark(#5b4a3a,#c9b494);--shade:light-dark(rgba(60,45,30,.55),rgba(0,0,0,.6));--yel:#f2c230;--tq:light-dark(#178d92,#3cc6cb);--red:light-dark(#d5381f,#ff5a3c);--card:light-dark(#f6ead2,#2c231b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance}
+h2{font:400 clamp(34px,5vw,50px)/1.05 "Kaushan Script",cursive;color:var(--red)}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--tq);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+nav .wrap{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav .logo{font:400 24px "Kaushan Script",cursive;color:var(--ink);text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:4px 18px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 2px;color:var(--soft)}
+nav .links a:hover{color:var(--red)}
+@media(max-width:600px){nav .wrap{padding-block:6px}nav .links{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px}nav .links a{flex:none;padding:6px 2px}}
+</style>
+<nav><div class="wrap"><a class="logo" href="#inicio">Supermarket Music</a>
+<div class="links"><a href="#fecha">Próxima fecha</a><a href="#banda">La banda</a><a href="#video">En vivo</a><a href="#musica">Escuchanos</a><a href="#contacto">Contacto</a></div></div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;min-height:min(88vh,760px);display:grid;align-items:center;background:radial-gradient(120% 90% at 85% 10%,light-dark(#f6e3bd,#3a2a1c),var(--bg) 60%)}
+.palm{position:absolute;inset:-10% -10% -10% -25%;width:135%;height:120%;color:var(--shade);filter:blur(2.5px);pointer-events:none;animation:sway 9s ease-in-out infinite alternate;transform-origin:20% 90%}
+@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.4deg)}}
+.hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font:400 clamp(54px,9vw,116px)/.95 "Kaushan Script",cursive;color:var(--yel);transform:rotate(-6deg);text-shadow:0 3px 0 rgba(0,0,0,.18),0 10px 30px rgba(0,0,0,.18)}
+.hero p.sub{margin:28px 0 0;font-size:clamp(17px,2vw,21px);max-width:30ch;font-weight:600}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;background:var(--red);color:#fff}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.ticket{background:var(--card);border-radius:20px;padding:26px 26px 22px;box-shadow:0 20px 50px rgba(40,25,10,.25);transform:rotate(2deg);position:relative}
+.ticket .tag{font-weight:800;font-size:14px;color:var(--tq)}
+.ticket h3{font:800 clamp(34px,4.2vw,48px)/1 Outfit,sans-serif;letter-spacing:.04em;margin:6px 0 2px}
+.ticket .sun{font:400 clamp(34px,4vw,46px)/1 "Kaushan Script",cursive;color:var(--red);transform:rotate(-4deg);display:inline-block}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:18px 0 0}
+.ticket dt{color:var(--soft);font-size:14px;padding-top:2px}.ticket dd{margin:0;font-weight:600;white-space:nowrap}
+.count{margin:16px 0 0;padding-top:14px;border-top:1px dashed color-mix(in srgb,var(--ink) 30%,transparent);font-weight:800;color:var(--red);min-height:1.5em}
+.sea{position:absolute;color:var(--tq);width:44px;height:58px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.ticket{transform:rotate(1deg);max-width:440px}}
+</style>
+<header class="hero band" id="inicio">
+<svg class="palm" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="currentColor">
+<defs><path id="lf" d="M0 0 C 60 -14 140 -20 210 -12 C 140 -6 60 0 0 6Z"/>
+<g id="fr"><path d="M0 0 C 200 -40 420 -40 620 10" fill="none" stroke="currentColor" stroke-width="7"/>
+<g><use href="#lf" transform="translate(40 -10) rotate(-55)"/><use href="#lf" transform="translate(40 -6) rotate(50)"/><use href="#lf" transform="translate(100 -22) rotate(-50)"/><use href="#lf" transform="translate(100 -18) rotate(55)"/><use href="#lf" transform="translate(165 -30) rotate(-45)"/><use href="#lf" transform="translate(165 -26) rotate(52)"/><use href="#lf" transform="translate(230 -34) rotate(-40)"/><use href="#lf" transform="translate(230 -30) rotate(48)"/><use href="#lf" transform="translate(300 -34) rotate(-36)"/><use href="#lf" transform="translate(300 -30) rotate(44)"/><use href="#lf" transform="translate(370 -30) rotate(-30)"/><use href="#lf" transform="translate(370 -26) rotate(40)"/><use href="#lf" transform="translate(440 -22) rotate(-24) scale(.85)"/><use href="#lf" transform="translate(440 -18) rotate(34) scale(.85)"/><use href="#lf" transform="translate(510 -10) rotate(-18) scale(.7)"/><use href="#lf" transform="translate(510 -6) rotate(28) scale(.7)"/></g></g></defs>
+<rect x="610" y="-20" width="34" height="760" opacity=".55"/>
+<g transform="translate(140 760)"><use href="#fr" transform="rotate(-62)"/><use href="#fr" transform="rotate(-40) scale(1.1)"/><use href="#fr" transform="rotate(-18) scale(.95)"/><use href="#fr" transform="rotate(-80) scale(.85)"/></g>
+</svg>
+<div class="wrap">
+<div>
+<h1>Supermarket<br>Music</h1>
+<p class="sub">Banda de La Barra, Punta del Este. Música en vivo para atardeceres largos.</p>
+<div class="cta"><a class="btn" href="#fecha">Ver próxima fecha</a><a class="btn alt" href="https://www.instagram.com/supermarket_music_la_barra/">Instagram</a><a class="btn sp" href="https://open.spotify.com/artist/6Cibsz4tNGDCaHwp112HRP">Spotify</a></div>
+</div>
+<aside class="ticket" aria-label="Próxima fecha">
+<div class="tag">Próxima fecha</div>
+<h3>EL POPU</h3><span class="sun">Sunset</span>
+<dl><dt>Día</dt><dd>Domingo 13 de diciembre</dd><dt>Hora</dt><dd>19:00 hs</dd><dt>Lugar</dt><dd>La Barra, Punta del Este</dd><dt>DJ set</dt><dd>Sebastián Rocha</dd></dl>
+<p class="count" id="count"></p>
+</aside>
+</div>
+</header>
+
+<style>
+#fecha{background:var(--sand2)}
+.gig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.gig img{width:100%;height:auto;border-radius:14px;box-shadow:0 24px 50px rgba(40,25,10,.3);transform:rotate(-1.5deg);display:block}
+.gig .when{font:800 clamp(30px,4vw,44px)/1.1 Outfit,sans-serif;margin:18px 0 8px}
+.gig .when span{color:var(--red);white-space:nowrap}
+.gig p{max-width:60ch}
+.facts{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px}
+.facts li{display:flex;gap:12px;align-items:baseline;border-top:1px solid color-mix(in srgb,var(--ink) 18%,transparent);padding-top:10px}
+.facts b{min-width:6.5em;color:var(--soft);font-weight:600}
+@media(max-width:760px){.gig{grid-template-columns:minmax(0,1fr)}.gig img{max-width:440px;margin:0 auto}}
+</style>
+<section class="band" id="fecha"><div class="wrap gig">
+<img src="flyer.jpg" alt="Flyer: Supermarket Music en El Popu Sunset, DJ set Sebastián Rocha, domingo 13 de diciembre, 19:00 hs, La Barra, Punta del Este" width="900" height="1108">
+<div>
+<h2>Próxima fecha</h2>
+<div class="when">Domingo 13 de diciembre · <span>19:00 hs</span></div>
+<p>Sunset en El Popu, La Barra. Con DJ set de Sebastián Rocha y la banda en vivo mientras cae el sol.</p>
+<ul class="facts">
+<li><b>Lugar</b><span>El Popu, La Barra, Punta del Este</span></li>
+<li><b>DJ set</b><span>Sebastián Rocha</span></li>
+<li><b>Producción</b><span><a href="https://www.instagram.com/fain6000/">@fain6000</a></span></li>
+</ul>
+<div class="cta"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=El+Popu+La+Barra+Punta+del+Este">Cómo llegar</a><a class="btn alt" href="https://www.instagram.com/supermarket_music_la_barra/">Seguinos para novedades</a></div>
+</div>
+</div></section>
+
+<style>
+.crew{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px;margin-top:30px}
+.m{background:var(--card);border-radius:18px;padding:22px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;text-decoration:none;transition:transform .2s}
+.m:hover{transform:translateY(-3px) rotate(-.5deg)}
+.m .av{grid-row:span 2;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:400 26px "Kaushan Script",cursive;color:#fff}
+.m .who{font-weight:800;font-size:17px;overflow-wrap:anywhere}
+.m .role{font-size:15px;color:var(--soft)}
+.intro{max-width:62ch;margin-top:14px}
+</style>
+<section class="band" id="banda"><div class="wrap">
+<h2>La banda</h2>
+<p class="intro">Siete músicos entre cuerdas, vientos, voz y mucha percusión. Tocá cualquier tarjeta para ir a su Instagram.</p>
+<div class="crew" id="crew"></div>
+</div></section>
+
+<style>
+#video{background:#120d14;color:#f4e6cc}
+#video h2{color:var(--yel)}
+.live{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.phone{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:464/832;background:#000;box-shadow:0 0 0 6px #2a1f2c,0 30px 70px rgba(0,0,0,.55),0 0 90px rgba(120,90,255,.25)}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.live p{max-width:46ch;font-size:clamp(17px,2vw,20px);margin:16px 0 0;color:#e6d6bb}
+.inst{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.inst li{border:1.5px solid rgba(244,230,204,.35);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:600}
+#video .btn.alt{color:#f4e6cc;border-color:#f4e6cc}
+@media(max-width:720px){.live{grid-template-columns:minmax(0,1fr)}.phone{max-width:330px;width:100%;margin:0 auto}}
+</style>
+<section class="band" id="video"><div class="wrap live">
+<div class="phone"><video src="envivo.mp4" poster="poster.jpg" controls playsinline preload="metadata" aria-label="Supermarket Music tocando en vivo"></video></div>
+<div>
+<h2>Así sonamos en vivo</h2>
+<p>Guitarras, saxo, trompeta, djembé, cajón, timbales y congas: una banda grande y con mucho groove. Dale play con sonido.</p>
+<ul class="inst"><li>Voz</li><li>Guitarra</li><li>Bajo</li><li>Vientos</li><li>Djembé</li><li>Cajón</li><li>Timbales</li><li>Congas</li></ul>
+<div class="cta"><a class="btn" href="#fecha">Vení el domingo</a><a class="btn yt" href="https://www.youtube.com/channel/UC17sls-EVZixRBE2a4Sk6hw">Más videos en YouTube</a><a class="btn alt" href="https://www.instagram.com/supermarket_music_la_barra/">Instagram</a></div>
+</div>
+</div></section>
+
+
+<style>
+.mus{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:center}
+.mus p{max-width:44ch;font-size:clamp(17px,2vw,20px);margin:16px 0 0}
+.spf{position:relative;min-height:452px;border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 20px 50px rgba(40,25,10,.22)}
+.spf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.spf .fb{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
+.spf .fb b{display:block;font-size:20px;margin:14px 0 6px}.spf .fb span{color:var(--soft);font-size:15px}
+.btn.sp{background:#1db954;color:#0b1f12}
+.btn.yt{background:#ff0033;color:#fff}
+.fab{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 10px 30px rgba(0,0,0,.3);transition:opacity .25s,transform .25s}
+.fab.off{opacity:0;transform:translateY(20px);pointer-events:none}
+@media(max-width:760px){.mus{grid-template-columns:minmax(0,1fr)}.spf{min-height:380px}}
+</style>
+<section class="band" id="musica"><div class="wrap mus">
+<div>
+<h2>Escuchanos</h2>
+<p>Nuestros 10 temas en Spotify. Dale play acá mismo o seguinos para enterarte cuando sale música nueva.</p>
+<div class="cta"><a class="btn sp" href="https://open.spotify.com/artist/6Cibsz4tNGDCaHwp112HRP">Seguinos en Spotify</a></div>
+</div>
+<div class="spf" id="spf"><div class="fb"><div><svg width="56" height="56" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1db954"/><path d="M6.5 9.3c3.8-1.1 7.9-.8 11 1M7.2 12.4c3.1-.9 6.3-.6 8.9.8M7.8 15.3c2.5-.6 4.9-.4 7 .7" stroke="#0b1f12" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+<b>Supermarket Music en Spotify</b><span>El reproductor aparece en la web publicada.</span>
+<div class="cta" style="justify-content:center"><a class="btn sp" href="https://open.spotify.com/artist/6Cibsz4tNGDCaHwp112HRP">Abrir en Spotify</a></div></div></div></div>
+</div></section>
+<a class="btn sp fab" id="fab" href="#musica">&#9654; Escuchar</a>
+<style>
+#contacto{background:var(--red);color:#fff8ea}
+#contacto h2{color:var(--yel)}
+.ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.ct p{font-size:clamp(18px,2.2vw,22px);max-width:34ch;margin:16px 0 0}
+.ct .btn{background:#fff8ea;color:#b52a14}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+@media(max-width:700px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contacto"><div class="wrap ct">
+<div><h2>Contacto y fechas</h2><p>¿Querés Supermarket Music en tu parador, bar o evento? Escribinos por Instagram.</p></div>
+<div class="cta"><a class="btn" href="https://www.instagram.com/supermarket_music_la_barra/">@supermarket_music_la_barra</a><a class="btn" href="https://open.spotify.com/artist/6Cibsz4tNGDCaHwp112HRP">Spotify</a><a class="btn" href="https://www.youtube.com/channel/UC17sls-EVZixRBE2a4Sk6hw">YouTube</a></div>
+</div></section>
+<footer>Supermarket Music · La Barra, Maldonado, Uruguay · <a href="https://www.instagram.com/supermarket_music_la_barra/">Instagram</a> · <a href="https://open.spotify.com/artist/6Cibsz4tNGDCaHwp112HRP">Spotify</a> · <a href="https://www.youtube.com/channel/UC17sls-EVZixRBE2a4Sk6hw">YouTube</a></footer>
+
+<script>
+{
+const crew=[
+["sebas.rocha2000","DJ y guitarra"],
+["veronicaaecharteaa","Voz"],
+["sermujer_infinita","Bajo"],
+["rijonet","Percusión"],
+["preveandres","Percusión"],
+["christopher_toto_delgado","Vientos, cuerdas y percusión"],
+["jorgegiribone","Cuerdas y percusión"],
+["fain6000","Producción"]];
+const cols=["#e2402a","#178d92","#d99a12","#8a5a3b"];
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const spf=document.getElementById('spf');
+if(!/claude/i.test(location.hostname)){const f=document.createElement('iframe');f.src='https://open.spotify.com/embed/artist/6Cibsz4tNGDCaHwp112HRP?utm_source=generator';f.title='Supermarket Music en Spotify';f.loading='lazy';f.allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';spf.appendChild(f)}
+const fab=document.getElementById('fab'),hide=new Set();
+const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?hide.add(e.target):hide.delete(e.target));fab.classList.toggle('off',hide.size>0)});
+['inicio','musica','contacto'].forEach(id=>io.observe(document.getElementById(id)));
+const gig=new Date(2026,11,13,19,0),cEl=document.getElementById('count');
+const tick=()=>{const d=gig-new Date();if(d<-5*3600e3){cEl.textContent='Esta fecha ya pasó — seguinos para la próxima';return}
+if(d<=0){cEl.textContent='¡Estamos tocando ahora!';return}
+const days=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5);cEl.textContent=days>1?`Faltan ${days} días`:days===1?`Falta 1 día y ${h} h`:`Hoy a las 19:00 — faltan ${h} h`};
+tick();setInterval(tick,60000);
+document.getElementById('crew').innerHTML=crew.map(([h,r],i)=>`<a class="m" href="https://www.instagram.com/${esc(h)}/"><span class="av" style="background:${cols[i%4]}">${esc(h[0].toUpperCase())}</span><span class="who">@${esc(h)}</span><span class="role">${esc(r)}</span></a>`).join('');
+}
+</script>
+</body>
+</html>
